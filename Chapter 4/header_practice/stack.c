@@ -3,8 +3,8 @@
 
 #define MAXVAL 1000
 
-int sp = 0;
-double stack[MAXVAL];
+static int sp = 0;
+static double stack[MAXVAL];
 
 void push(double val)
 {
