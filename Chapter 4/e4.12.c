@@ -23,6 +23,11 @@ int main()
 	printf("%s\n", anumber);
 }
 
+/* this function is worthless
+   only the first call works, as the static variable for 
+   indexing will not reset to 0 after function returns to
+   the original, non-itoa caller and subsequent calls simply write
+   or append to the end of the current string */
 void myitoa(int n, char s[])
 {
 	static int i = 0;
