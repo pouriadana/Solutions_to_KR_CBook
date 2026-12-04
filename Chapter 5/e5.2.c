@@ -36,7 +36,7 @@ int getdouble(double *pn)
 		c2 = c;
 		c = getch();
 		if (!isdigit(c) && c != '.') {	// handle -.1 as -0.1
-			ungetch(c), ungetch(c2);
+			ungetch(c), ungetch(c2);	// refuse lone '-' or '+' as valid a zero (0)
 			return 0;
 		}
 	}
