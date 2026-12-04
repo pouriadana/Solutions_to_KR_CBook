@@ -3,11 +3,12 @@
 
 #include <stdio.h>
 #include <stdlib.h>
-#include "../getline.h"
+#include <string.h>
 #define MAX 1000
 
 
 void myitoa(int n, char []);
+int getline(char s[], int size);
 
 int main()
 {
@@ -41,4 +42,15 @@ void myitoa(int n, char s[])
 	}
 	s[i+1] = '\0';
 	s[i++] = n % 10 + '0';
+}
+
+int getline(char s[], int size)
+{
+	int i, c;
+	for (i = 0; (c = getchar()) != EOF && c != '\n'; i++)
+		s[i] = c;
+	if (c == '\n')
+		s[i++] = '\n';
+	s[i] = '\0';
+	return i;
 }
