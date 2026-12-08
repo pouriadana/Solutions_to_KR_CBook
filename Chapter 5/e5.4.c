@@ -13,14 +13,14 @@ int main()
 {
 	char line[MAX];
 	while (getline(line, MAX) > 0) {
-		if (mystrend(line, "s\n"))
+		if (mystrend(line, "tion\n"))
 			printf("OK\n");
 	}
 }
 
 int mystrend(char *s, char *t)
 {
-	
+	char *ogs = s;
 	char *ogt = t;	// origin for t
 	
 	while (*s != '\0')
@@ -30,6 +30,8 @@ int mystrend(char *s, char *t)
 	while (*s == *t)
 		if (t == ogt)
 			return 1;
+		else if (s == ogs)
+			return 0;
 		else 
 			s--, t--;
 	return 0;
