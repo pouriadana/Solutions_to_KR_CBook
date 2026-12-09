@@ -42,5 +42,5 @@ int mystrncmp(char *s, char *t, int n)
 	for (i = 0; i < n; i++)
 		if (*s++ != *t++)
 			break;
-	return i == n ? 0 : *--s - *--t;
+	return i == n ? 0 : *--s - *--t;	// (*--s == *(--s))
 }
