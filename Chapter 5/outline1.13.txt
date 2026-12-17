@@ -16,3 +16,115 @@ Display a symbol for Any cell with length L where L >= Maximum length
 Subtract one from maximum length
 
 Averylargewordindeed
+
+In today’s technology world, mastering computational thinking techniques is important. These techniques
+Offer a systematic way to solve problems using tools like data structures, which are like containers used to
+Organize and store data efficiently in a computer. They define how data is logically arranged and manipulated,
+Making it easier to access and work with information in algorithms and programs. There are four key techniques (cornerstones) to computational thinking, as illustrated in Figure 2.4.
+
+Are always cup-shaped. They have a line of symmetry like the dashed lines shown in the figures below. If we fold on this line, the two halves will match exactly. The curve goes on forever. The highest or lowest point on the curve is called the vertex. The sec-
+Ond coordinate of the vertex is 
+Either the smallest value of y or 
+The largest value of y. The vertex 
+Is also thought of as a turning  
+Point. Graphs of quadratic equations are called parabolas.
+Quay meteor bolt
+Fern barn kite wall stone lotus
+Metal point peat gorge snag surge
+Olive hare grove flint radar watch
+Quarry barn olive
+Threshold plume candle jade
+Arch cactus rune thread quartz tinder
+Shore scrub pier nettle parapet steel viper
+Rapids otter moor maple hazel shale hearth
+Link geode bluff ozone sage brush
+Spore forge river arrow fig vine timber
+Shrub moon mast ruin fig vale radar
+Sleet creek nimbus swamp moon
+Quill vale silver fern gust
+Cliff cable island creek igloo
+Seed comet nectar
+Prairie ruby pond hearth scroll
+Crow kernel slate node nest delta ridge
+Lantern kite moth beacon spore quartz
+Stone nimbus compass ray
+Shore plaza fog ochre
+Ranch ruin plank bolt creek tide
+Linen quarry monolith ore lantern
+Slope steam parcel nectar wing arch
+Yarn mast hearth gleam thread jar
+Storm steel smoke lynx
+Parcel raven row
+Igloo pond link star gorge echo rift
+Weir mesa apple grain ring port crow
+Glen marsh balsa breeze wing wake
+Thread rope pulse rim
+Badge valley seed grain maple pebble velvet
+Glow seal glacier zinc fig tundra
+Snow meteor oxide wall wing ozone zone
+Plaza vault stem torch kiln seed stack
+Storm scroll lantern rope
+Candle west dusk rust coil ranch
+Mast riff rail
+Turf vein rapids plume metal pumice
+Swamp trail void
+Snag brush owl ash spur
+Berry vale cape
+Rubble olive spoke
+Drift valley pact wall comet
+Road trunk amber fern leaf root
+Plume linen soot pier
+Heron stag comet roam moor parcel shore
+Moss buckle bamboo lance
+Volt twig sleet void desert sand
+Tinder rubble pivot yard amber shale scroll
+Anvil vein perch drift oar nectar gleam
+Steppe wick reed onyx hull
+Drift pod shelf anvil
+Paddle falcon knoll hull
+Lagoon atlas hawk frost
+Resin nettle weir rift nettle
+Sparrow balsa island trunk rivet quarry bone
+Void finch spoke ruin rope
+Fuel mound meteor weir berry hearth
+Torrent wheel orbit cedar edge glen wing
+Path ember wick summit lens jar
+Jade surge tarn finch maple
+Obsidian cliff wave jar riff sun
+Row volt verge mud velvet
+Prairie crest raft
+Harbor candle inlet
+Vale loch arrow star
+Wire ink shrub
+Plain palm ozone fuel
+Finch lance scroll tinder pulse
+Weir shore brick vortex wade ruby road
+Well pier zinc ink
+Pumice ripple steel mesa
+Breeze moor ruin barn stream
+Clover bone ripple rift ash weir
+Steam spark raven oasis palm
+Paddle hull moor wolf spore thicket scrub
+Well link flood hawk
+Geode reef plank
+Jet valley cargo ledge peat coil
+Thorn pike pivot viper
+Turf soot dew cargo shale
+Ray marsh marble storm
+Nest mesa shore cliff ash row
+Slope larch smoke
+Fog shelf ember plume
+Wire point pier finch
+Mesa topaz wick rail dawn prairie
+Ink mound road moss topaz
+Peat quill river canyon ash loch
+Cape obsidian void birch smoke brook
+Plaza star torrent port
+Wick gale nest lens gleam
+Hull summit metal slate row wax parapet
+Peat scroll valley
+Resin parcel moss cape vapor tinder
+Rivet threshold resin dagger
+Rune ice garnet
+Whirl apple compass lotus
+Plaza cable crest
