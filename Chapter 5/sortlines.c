@@ -1,0 +1,100 @@
+/* Book's program from section 5.6 
+   read lines and sort them */
+#include <stdio.h>
+#include <string.h>
+
+#define MAXLINES 5000
+
+char *lineptr[MAXLINES];
+
+int readlines(char *lines[], int nlines);
+void writelines(char *lines[], int nlines);
+
+int main()
+{
+	int nlines;
+	char *lines[MAXLINES];
+	void qsort(char *lines[], int left, int right);
+
+	if ((nlines = readlines(lines, MAXLINES)) >= 0) {
+		qsort(lines, 0, nlines-1);
+		writelines(lines, nlines);
+		return 0;
+	} else {
+		printf("input too big to sort\n");
+		return 1;
+	}
+}
+
+#define MAXLEN 1000 /* maximum length of a line */
+int getline(char * , int);
+char *alloc(int n);
+
+int readlines(char *lines[], int maxlines)
+{
+	int nlines, len;
+	char *p, line[MAXLEN];
+	
+	nlines = 0;
+	while ((len = getline(line, MAXLEN)) > 0) {
+		if (nlines >= maxlines || (p = alloc(len)) == NULL)
+			return -1;
+		else {
+			strcpy(p, line);
+			p[len-1] = '\0';	// remove newline; wastes one cell
+			lines[nlines++] = p;
+		}
+	}
+	return nlines;
+}
+
+void writelines(char *lines[], int maxlines)
+{
+	int i;
+
+	for (i = 0; i < maxlines; i++)
+		printf("%s\n", lines[i]);
+}
+
+int getline(char s[], int size)
+{
+	int i, c;
+	for (i = 0; i < size-1 && (c = getchar()) != EOF && c != '\n'; i++)
+		s[i] = c;
+	if (c == '\n')
+		s[i++] = '\n';
+	s[i] = '\0';
+	return i;
+}
+
+#define MAXALLOC 10000
+
+static char allocbuf[MAXALLOC];
+static char *allocp = allocbuf;
+
+char *alloc(int n)
+{
+	if (MAXALLOC - (allocp - allocbuf) >= n) {
+		allocp += n;
+		return allocp - n;
+	} else
+		return NULL;
+}
+
+void qsort(char *lines[], int left, int right)
+{
+	int last, i;
+	void swap(char *lines[], int p1, int p2);
+	if (left > right)
+		return;
+	swap(lines, left, (left+right)/2);
+	last = left;
+	for (i = last+1; i <= right; i++) {
+		if (strcmp(lines[left], lines[i]) > 0) {
+			swap(lines, ++last, i);
+		}
+	}
+	swap(lines, left, last);
+	qsrot(lines, left, last-1);
+	qsort(lines, last+1, right);
+}
