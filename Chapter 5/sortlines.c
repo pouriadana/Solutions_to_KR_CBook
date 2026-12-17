@@ -85,7 +85,7 @@ void qsort(char *lines[], int left, int right)
 {
 	int last, i;
 	void swap(char *lines[], int p1, int p2);
-	if (left > right)
+	if (left >= right)		// no sorting is necessary if array hold less than 2 elements
 		return;
 	swap(lines, left, (left+right)/2);
 	last = left;
@@ -95,6 +95,14 @@ void qsort(char *lines[], int left, int right)
 		}
 	}
 	swap(lines, left, last);
-	qsrot(lines, left, last-1);
+	qsort(lines, left, last-1);
 	qsort(lines, last+1, right);
+}
+
+void swap(char *lines[], int p1, int p2)
+{
+	char *t;
+	t = *(lines + p1);
+	*(lines + p1) = *(lines + p2);
+	*(lines + p2) = t;
 }
