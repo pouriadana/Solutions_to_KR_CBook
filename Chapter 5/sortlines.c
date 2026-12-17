@@ -2,6 +2,7 @@
    read lines and sort them */
 #include <stdio.h>
 #include <string.h>
+#include <time.h>
 
 #define MAXLINES 5000
 
@@ -16,9 +17,12 @@ int main()
 	char *lines[MAXLINES];
 	void qsort(char *lines[], int left, int right);
 
+	clock_t te, ts = clock();	/* time-end; time-start*/
 	if ((nlines = readlines(lines, MAXLINES)) >= 0) {
 		qsort(lines, 0, nlines-1);
 		writelines(lines, nlines);
+		te = clock();
+		printf("elapsed: %gms", 1000.0 * (te - ts)/(double)CLOCKS_PER_SEC);
 		return 0;
 	} else {
 		printf("input too big to sort\n");
