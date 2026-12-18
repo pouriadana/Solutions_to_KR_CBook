@@ -32,6 +32,9 @@ int getline(char s[], int size)
 	return i;
 }
 
+#define MIN_PRN_CHAR ' '
+#define MAX_PRN_CHAR '~'
+
 void expand(char s[])
 {
    int i, start, end;
@@ -43,10 +46,10 @@ void expand(char s[])
          start = s[i];
       if (s[i] == '-' && s[i+1] != '-') {
          if (start == -1)
-            start = ' ';
+            start = MIN_PRN_CHAR;
          end = s[i+1];
          if (end == '\0' || end == '\n')
-            display(start, '~');
+            display(start, MAX_PRN_CHAR);
          else 
             display(start, end);
       }
