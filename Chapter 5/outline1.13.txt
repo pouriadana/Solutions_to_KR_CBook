@@ -11,7 +11,7 @@ Print a newline
 [Vertical View]
 Max length is known, make a copy of it
 Go through the length array:
-if max length copy variable is 0, break out
+If max length copy variable is 0, break out
 Display a symbol for Any cell with length L where L >= Maximum length 
 Subtract one from maximum length
 

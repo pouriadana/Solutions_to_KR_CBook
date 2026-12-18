@@ -1,0 +1,131 @@
+while there's input
+determine when a word is detected
+count the length of the word, sub to array to save count
+track the maximum length in a max variable
+
+[horizontal view] 
+up to the maximum length, go through the lengths array
+for each cell, if cell > 0, print n stars where n == length of arr[cell]
+print a newline 
+
+[vertical view]
+max length is known, make a copy of it
+go through the length array:
+if max length copy variable is 0, break out
+display a symbol for any cell with length l where l >= maximum length 
+subtract one from maximum length
+
+averylargewordindeed
+
+in today's technology world, mastering computational thinking techniques is important. these techniques
+offer a systematic way to solve problems using tools like data structures, which are like containers used to
+organize and store data efficiently in a computer. they define how data is logically arranged and manipulated,
+making it easier to access and work with information in algorithms and programs. there are four key techniques (cornerstones) to computational thinking, as illustrated in figure 2.4.
+
+are always cup-shaped. they have a line of symmetry like the dashed lines shown in the figures below. if we fold on this line, the two halves will match exactly. the curve goes on forever. the highest or lowest point on the curve is called the vertex. the sec-
+ond coordinate of the vertex is 
+either the smallest value of y or 
+the largest value of y. the vertex 
+is also thought of as a turning  
+point. graphs of quadratic equations are called parabolas.
+quay meteor bolt
+fern barn kite wall stone lotus
+metal point peat gorge snag surge
+olive hare grove flint radar watch
+quarry barn olive
+threshold plume candle jade
+arch cactus rune thread quartz tinder
+shore scrub pier nettle parapet steel viper
+rapids otter moor maple hazel shale hearth
+link geode bluff ozone sage brush
+spore forge river arrow fig vine timber
+shrub moon mast ruin fig vale radar
+sleet creek nimbus swamp moon
+quill vale silver fern gust
+cliff cable island creek igloo
+seed comet nectar
+prairie ruby pond hearth scroll
+crow kernel slate node nest delta ridge
+lantern kite moth beacon spore quartz
+stone nimbus compass ray
+shore plaza fog ochre
+ranch ruin plank bolt creek tide
+linen quarry monolith ore lantern
+slope steam parcel nectar wing arch
+yarn mast hearth gleam thread jar
+storm steel smoke lynx
+parcel raven row
+igloo pond link star gorge echo rift
+weir mesa apple grain ring port crow
+glen marsh balsa breeze wing wake
+thread rope pulse rim
+badge valley seed grain maple pebble velvet
+glow seal glacier zinc fig tundra
+snow meteor oxide wall wing ozone zone
+plaza vault stem torch kiln seed stack
+storm scroll lantern rope
+candle west dusk rust coil ranch
+mast riff rail
+turf vein rapids plume metal pumice
+swamp trail void
+snag brush owl ash spur
+berry vale cape
+rubble olive spoke
+drift valley pact wall comet
+road trunk amber fern leaf root
+plume linen soot pier
+heron stag comet roam moor parcel shore
+moss buckle bamboo lance
+volt twig sleet void desert sand
+tinder rubble pivot yard amber shale scroll
+anvil vein perch drift oar nectar gleam
+steppe wick reed onyx hull
+drift pod shelf anvil
+paddle falcon knoll hull
+lagoon atlas hawk frost
+resin nettle weir rift nettle
+sparrow balsa island trunk rivet quarry bone
+void finch spoke ruin rope
+fuel mound meteor weir berry hearth
+torrent wheel orbit cedar edge glen wing
+path ember wick summit lens jar
+jade surge tarn finch maple
+obsidian cliff wave jar riff sun
+row volt verge mud velvet
+prairie crest raft
+harbor candle inlet
+vale loch arrow star
+wire ink shrub
+plain palm ozone fuel
+finch lance scroll tinder pulse
+weir shore brick vortex wade ruby road
+well pier zinc ink
+pumice ripple steel mesa
+breeze moor ruin barn stream
+clover bone ripple rift ash weir
+steam spark raven oasis palm
+paddle hull moor wolf spore thicket scrub
+well link flood hawk
+geode reef plank
+jet valley cargo ledge peat coil
+thorn pike pivot viper
+turf soot dew cargo shale
+ray marsh marble storm
+nest mesa shore cliff ash row
+slope larch smoke
+fog shelf ember plume
+wire point pier finch
+mesa topaz wick rail dawn prairie
+ink mound road moss topaz
+peat quill river canyon ash loch
+cape obsidian void birch smoke brook
+plaza star torrent port
+wick gale nest lens gleam
+hull summit metal slate row wax parapet
+peat scroll valley
+resin parcel moss cape vapor tinder
+rivet threshold resin dagger
+rune ice garnet
+whirl apple compass lotus
+plaza cable crest
+
