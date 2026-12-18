@@ -37,13 +37,16 @@ void expand(char s[])
    int i, start, end;
    void display(char begin, char end);
 
+   start = -1;    // deal with "-a"
    for (i = 0; s[i] != '\0'; i++) {
-      if (s[i] != '-' || (i == 0 && s[i] == '-'))
+      if (s[i] != '-' || (s[i] == '-' && s[i+1] == '-'))
          start = s[i];
-      if (i > 0 && s[i] == '-' && s[i+1] != '-') {
+      if (s[i] == '-' && s[i+1] != '-') {
+         if (start == -1)
+            start = ' ';
          end = s[i+1];
          if (end == '\0' || end == '\n')
-            display(start, CHAR_MAX-1);
+            display(start, '~');
          else 
             display(start, end);
       }
