@@ -40,10 +40,10 @@ void expand(char s[])
    for (i = 0; s[i] != '\0'; i++) {
       if (s[i] != '-' || (i == 0 && s[i] == '-'))
          start = s[i];
-      if (s[i] == '-' && s[i+1] != '-') {
+      if (i > 0 && s[i] == '-' && s[i+1] != '-') {
          end = s[i+1];
-         if (end == '\0')
-            display(start, CHAR_MAX);
+         if (end == '\0' || end == '\n')
+            display(start, CHAR_MAX-1);
          else 
             display(start, end);
       }
