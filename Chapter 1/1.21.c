@@ -5,7 +5,7 @@
 #include <stdio.h>
 
 #define MAX 1000
-#define TAB_STOP 4
+#define TAB_STOP 8
 
 int getline(char s[], int size);
 void entab(char line[], int tab_column);
@@ -24,12 +24,12 @@ void copy(char dest[], char src[]);
 
 void entab(char line[], int tab_column)
 {
-	int i, icopy, i8, i8copy, temp;
-	int ibackup, icopybackup;
+	int i, icopy, i8, i8copy;
+	int ibackup, c;
 	char linecp[MAX];
 
 	i8 = 1;
-	for (i = icopy = temp = 0; line[i]; ) {
+	for (i = icopy = 0; line[i]; ) {
 		if (line[i] == ' ') {
 			i8copy = i8;
 			ibackup = i;
@@ -42,8 +42,10 @@ void entab(char line[], int tab_column)
 				i = ibackup;
 			}
 		}
-		linecp[icopy++] = line[i++];
+		c = linecp[icopy++] = line[i++];
 		i8++;
+		if (c == '\t')
+			i8 = 1;
 		if (i8 > tab_column)
 			i8 %= tab_column;
 	}
