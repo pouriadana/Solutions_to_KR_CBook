@@ -1,7 +1,7 @@
 /* exercise 5-10
    write expr program that accepts RPN expressions as arguments
    expr 2 3 4 + *
-   = 20 */
+   = 14 */
 
 #include <stdio.h>
 #include <ctype.h>
