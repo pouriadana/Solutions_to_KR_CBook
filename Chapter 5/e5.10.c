@@ -16,12 +16,10 @@ int main(int argc, char *argv[])
 
 	while (--argc > 0 && *++argv) {
 		if (isdigit(**argv) || ((**argv == '-' || **argv == '+') && isdigit((*argv)[1])) ) {
-			//printf("pushing %s as %g\n", *argv, atof(*argv));
 			push(atof(*argv));
 		} else {
 			switch (**argv) {	// = argv[i][0]; first character of an string;
 			case '+':
-				//printf("addition op\n");
 				push(pop() + pop());
 				break;
 			case '-':
